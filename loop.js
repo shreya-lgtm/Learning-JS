@@ -10,6 +10,11 @@ while(x<=10){
     console.log(x*x*x);
     x++;
 }
+// 2.Create a list of 10 items with random numbers and read them.
+const num = [2,25,300,9,6,40,20,25,13,7];
+for(let x=0; x=num.length ; x++){
+    console.log(num(x));
+}
 
 
 
