@@ -15,7 +15,11 @@ const num = [2,25,300,9,6,40,20,25,13,7];
 for(let x=0; x=num.length ; x++){
     console.log(num(x));
 }
-
+//3.From this above list, read the square of those numbers
+ const num = [2,25,300,9,6,40,20,25,13,7];
+for(let x=0; x=num.length ; x++){
+    console.log(num(x)*num(x));
+}
 
 
 
