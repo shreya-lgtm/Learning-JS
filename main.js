@@ -67,3 +67,53 @@ console.log(list[3])
 console.log(list[10])
 console.log(list[10].role)
 console.log(list[11][2])
+
+//Operators
+/*1.Arithmatic Operators:*, -, +, %, /, ++(increament by 1), --(decrement by 1)
+2.Relational Operators: >, <, >=, <=, !=, ==
+3.Logical Operators: AND(&&),OR(||),NOT(!)
+*/
+// Arithmatic Operator
+console.log(8+10);
+console.log(8%2)
+// console.log(10++)
+// console.log(10--)
+console.log(3**2)
+console.log(432-1)
+console.log(10*2)
+console.log(10/2)
+ let num =10;
+ num++;
+ console.log(num)
+  
+ num--;
+ console.log(num)
+
+//  Relational operators
+console.log(10>9);//true
+console.log(10==10);//true
+console.log(100>=99);//true
+console.log(100<=10);//false
+console.log(10 =="10");//true,data types doesn't matter
+console.log(10 ==="10");//false,data types
+
+//Logical Operators
+console.log("-----logical Operator------")
+//AND
+console.log(true && false)//false
+console.log(false&& false)//false
+console.log(true&&true)//true
+console.log(num>5 && num<11)
+console.log(num>100 && num<11)
+console.log(num>100 && num<11 && num>1)
+
+//OR
+console.log(true || true)
+console.log(false || true)
+console.log(num>90 || num<11)
+console.log(num>100 || num<11)
+console.log(num<100 || num>11)
+
+//NOT
+console.log(!true)
+console.log(!(num > 5));
